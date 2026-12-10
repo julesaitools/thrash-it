@@ -40,7 +40,7 @@ struct PermissionView: View {
             Spacer()
 
             if denied {
-                Text("De app heeft geen toegang tot je foto's. Zet het aan bij Instellingen › Thrash It › Foto's › Volledige toegang.")
+                Text("De app heeft geen toegang tot je foto's. Zet het aan bij Instellingen › Trash It › Foto's › Volledige toegang.")
                     .font(.rounded(.footnote, weight: .medium))
                     .multilineTextAlignment(.center)
                     .foregroundStyle(.secondary)

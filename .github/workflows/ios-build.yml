@@ -18,8 +18,8 @@ jobs:
       - name: Build for iOS Simulator (no signing)
         run: |
           xcodebuild build \
-            -project ThrashIt.xcodeproj \
-            -scheme ThrashIt \
+            -project TrashIt.xcodeproj \
+            -scheme TrashIt \
             -configuration Debug \
             -destination 'generic/platform=iOS Simulator' \
             CODE_SIGNING_ALLOWED=NO

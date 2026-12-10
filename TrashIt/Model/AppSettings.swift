@@ -15,7 +15,7 @@ enum AppSettings {
         static let sessionSize = 30
         static let order = SessionOrder.newestFirst
         static let groupingEnabled = true
-        static let groupGap = 3.0
+        static let groupGap = 10.0
         static let reminderEnabled = false
         static let reminderMinutes = 20 * 60 // 20:00
     }

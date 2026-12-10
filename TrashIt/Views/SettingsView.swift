@@ -29,7 +29,7 @@ struct SettingsView: View {
                 Section {
                     Toggle("Bijna-dezelfde foto's samenvoegen", isOn: $groupingEnabled)
                     if groupingEnabled {
-                        Stepper(value: $groupGap, in: 1...10, step: 1) {
+                        Stepper(value: $groupGap, in: 1...30, step: 1) {
                             Text("Binnen \(Int(groupGap)) \(Int(groupGap) == 1 ? "seconde" : "seconden") van elkaar")
                         }
                     }
@@ -48,7 +48,7 @@ struct SettingsView: View {
                     Text("Herinnering")
                 } footer: {
                     if notificationsDenied {
-                        Text("Meldingen staan uit voor deze app. Zet ze aan in Instellingen › Thrash It › Meldingen.")
+                        Text("Meldingen staan uit voor deze app. Zet ze aan in Instellingen › Trash It › Meldingen.")
                     } else {
                         Text("Heb je je sessie al gedaan? Dan krijg je die dag geen melding.")
                     }

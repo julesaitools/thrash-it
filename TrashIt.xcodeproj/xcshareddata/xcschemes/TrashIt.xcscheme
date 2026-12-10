@@ -15,9 +15,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "A10000000000000000000006"
-               BuildableName = "ThrashIt.app"
-               BlueprintName = "ThrashIt"
-               ReferencedContainer = "container:ThrashIt.xcodeproj">
+               BuildableName = "TrashIt.app"
+               BlueprintName = "TrashIt"
+               ReferencedContainer = "container:TrashIt.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -44,9 +44,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "A10000000000000000000006"
-            BuildableName = "ThrashIt.app"
-            BlueprintName = "ThrashIt"
-            ReferencedContainer = "container:ThrashIt.xcodeproj">
+            BuildableName = "TrashIt.app"
+            BlueprintName = "TrashIt"
+            ReferencedContainer = "container:TrashIt.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -61,9 +61,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "A10000000000000000000006"
-            BuildableName = "ThrashIt.app"
-            BlueprintName = "ThrashIt"
-            ReferencedContainer = "container:ThrashIt.xcodeproj">
+            BuildableName = "TrashIt.app"
+            BlueprintName = "TrashIt"
+            ReferencedContainer = "container:TrashIt.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

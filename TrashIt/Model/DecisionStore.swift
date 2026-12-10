@@ -64,7 +64,7 @@ final class DecisionStore {
     private(set) var state: PersistedState
 
     private let fileURL: URL
-    private let saveQueue = DispatchQueue(label: "app.thrashit.store", qos: .utility)
+    private let saveQueue = DispatchQueue(label: "app.trashit.store", qos: .utility)
 
     init(fileName: String = "decisions.json") {
         let directory = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0]

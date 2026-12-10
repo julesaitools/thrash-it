@@ -29,7 +29,7 @@ struct HomeView: View {
                 .padding()
             }
             .background(Color(.systemGroupedBackground))
-            .navigationTitle("Thrash It")
+            .navigationTitle("Trash It")
             .toolbar {
                 ToolbarItem(placement: .primaryAction) {
                     Button {

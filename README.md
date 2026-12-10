@@ -1,4 +1,4 @@
-# Thrash It 📸🔥
+# Trash It 📸🔥
 
 Een iPhone-app om elke dag even door je foto's te swipen.
 **Links = weggooien, rechts = bewaren.** Sessies van 30, met een dagelijkse reeks (streak).
@@ -22,7 +22,7 @@ Een iPhone-app om elke dag even door je foto's te swipen.
 
 ### Bijna dezelfde foto's (series)
 
-Foto's die binnen een paar seconden na elkaar zijn gemaakt (standaard 3 seconden, instelbaar 1–10)
+Foto's die binnen een paar seconden na elkaar zijn gemaakt (standaard 10 seconden, instelbaar 1–30)
 komen als **één kaart** met een stapeltje erachter. Bursts werken net zo.
 
 - **Swipe rechts of tik** → het scherm *Kies de beste*: blader groot door de foto's, knijp of dubbeltik
@@ -37,11 +37,11 @@ Screenshots en video's worden nooit samengevoegd.
 
 Je hebt een **Mac met Xcode** nodig (gratis in de App Store).
 
-1. Open `ThrashIt.xcodeproj` in Xcode.
-2. Klik links op het project **ThrashIt** → target **ThrashIt** → tab **Signing & Capabilities**.
+1. Open `TrashIt.xcodeproj` in Xcode.
+2. Klik links op het project **TrashIt** → target **TrashIt** → tab **Signing & Capabilities**.
 3. Kies bij **Team** je Apple ID (Xcode › Settings › Accounts om er een toe te voegen).
-   Krijg je een fout over de bundle identifier? Verander `app.thrashit.photos` in iets unieks,
-   bijvoorbeeld `nl.jouwnaam.thrashit`.
+   Krijg je een fout over de bundle identifier? Verander `app.trashit.photos` in iets unieks,
+   bijvoorbeeld `nl.jouwnaam.trashit`.
 4. Sluit de iPhone aan met een kabel, kies hem bovenin als apparaat en druk op ▶︎ (Run).
 5. Op de iPhone, de eerste keer:
    - **Instellingen › Privacy en beveiliging › Ontwikkelaarsmodus** aanzetten (iPhone herstart).
@@ -55,7 +55,7 @@ en kun je hem ook via TestFlight installeren zonder kabel.
 ## Techniek
 
 - SwiftUI + PhotoKit, iOS 17+, geen externe libraries.
-- `ThrashIt/Model`: sessielogica, groeperen van series, opslag van keuzes (`decisions.json` in Application Support).
-- `ThrashIt/Services`: foto-bibliotheek, laden van beeld/video, herinneringen.
-- `ThrashIt/Views`: alle schermen.
+- `TrashIt/Model`: sessielogica, groeperen van series, opslag van keuzes (`decisions.json` in Application Support).
+- `TrashIt/Services`: foto-bibliotheek, laden van beeld/video, herinneringen.
+- `TrashIt/Views`: alle schermen.
 - GitHub Actions bouwt de app bij elke push op een Mac (`.github/workflows/ios-build.yml`).

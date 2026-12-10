@@ -4,7 +4,7 @@ import UserNotifications
 /// Daily nudge, the streak-app way: one notification per day at the chosen time,
 /// skipped for today once today's session is done.
 enum ReminderScheduler {
-    private static let prefix = "app.thrashit.reminder."
+    private static let prefix = "app.trashit.reminder."
 
     static func requestPermission() async -> Bool {
         (try? await UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .sound, .badge])) ?? false

@@ -2,7 +2,7 @@ import AVFoundation
 import SwiftUI
 
 @main
-struct ThrashItApp: App {
+struct TrashItApp: App {
     @State private var app: AppModel
 
     init() {
